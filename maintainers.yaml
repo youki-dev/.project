@@ -18,6 +18,7 @@ maintainers:
           - tommady
           - nayuta723
           - ARMeeru
+          - donkomura
   - project_id: "oci-spec-rs"
     org: "youki-dev"
     teams:
